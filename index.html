@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>api</title>
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+    <div class="boxP">
+        <h1>Conversor de monedas nacional</h1>
+        <p>Pesos CLP</p>
+        <div>
+            <input id="pesoChileno" type="number">
+            <p>Moneda a convertir</p>
+            <select id="seleccionar">
+                <option value="dolar">Dolar</option>
+                <option value="euro">Euro</option>
+            </select>
+            <button id="buscar">Buscar</button>
+        </div>
+        <span id="cantidad"></span>
+
+    </div>
+
+    <div>
+        <canvas id="myChart"></canvas>
+    </div>
+
+    <script src="./assets/js/script.js"></script>
+
+
+
+</body>
+
+</html>
